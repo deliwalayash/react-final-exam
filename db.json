@@ -1,0 +1,62 @@
+{
+  "posts": [
+    {
+      "id": "1",
+      "title": "Welcome to the Blog",
+      "content": "This is the first post on this brand new blog built with React and Redux.",
+      "category": "Technology",
+      "authorId": "1",
+      "date": "2026-03-10T10:00:00.000Z",
+      "image": "https://picsum.photos/id/10/800/400",
+      "views": 151
+    },
+    {
+      "id": "2",
+      "title": "Learning React Router v6",
+      "content": "React Router v6 brings a lot of changes from v5, making routing much simpler and more declarative.",
+      "category": "Programming",
+      "authorId": "2",
+      "date": "2026-03-11T14:30:00.000Z",
+      "image": "https://picsum.photos/id/20/800/400",
+      "views": 320
+    },
+    {
+      "id": "2908c1db-7f63-42dc-be0a-9f7ac489d6e7",
+      "title": "hello",
+      "content": "hello",
+      "category": "Technology",
+      "image": "https://www.youtube.com/watch?v=h-_rWPu1P5U",
+      "authorId": "1",
+      "date": "2026-03-13T10:28:48.200Z",
+      "views": 0
+    },
+    {
+      "id": "e6ec7cfc-af3d-42ff-927d-06e9697c93ec",
+      "title": "heloo k",
+      "content": "lkjasdlkjflkj",
+      "category": "Technology",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRI2SL5KevpVvVgVlxWewr4qS7NeFaFFTaBZg&s",
+      "authorId": "1ecafa71-68db-4085-b799-e704cd0bf4ab",
+      "date": "2026-03-13T10:53:17.284Z",
+      "views": 1
+    }
+  ],
+  "users": [
+    {
+      "id": "1",
+      "username": "admin",
+      "password": "password"
+    },
+    {
+      "id": "2",
+      "username": "john_doe",
+      "password": "password"
+    },
+    {
+      "id": "1ecafa71-68db-4085-b799-e704cd0bf4ab",
+      "username": "yash2",
+      "password": "123456"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
